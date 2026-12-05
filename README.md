@@ -280,8 +280,6 @@ The `deploy/run.sh` script applies:
 
 ## Development
 
-Open in VS Code with DevContainers extension for pre-configured development environment.
-
 ### Dependencies
 
 ```bash
